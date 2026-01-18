@@ -1,0 +1,320 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  width: 100%;
+  height: 100%;
+  background-color: rgb(255, 255, 255);
+}
+.navbar {
+  width: 90%;
+  height: 120px;
+  background-color: #0353a4;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border-radius: 20px;
+  margin-left: 110px;
+  margin-top: 30px;
+  font-family: "Poppins", sans-serif;
+}
+.navbar ul li {
+  font-size: 25px;
+  display: inline-block;
+  margin: 20px;
+  color: white;
+}
+.navbar ul li a {
+  text-decoration: none;
+  color: white;
+}
+.navbar h1 {
+  font-size: 50px;
+  color: white;
+}
+.container {
+  width: 100%;
+  height: 450px;
+  background-image: url("stock_images/heading.png");
+  background-size: 800px;
+  background-position: right;
+  background-repeat: no-repeat;
+  position: relative;
+  margin-top: 30px;
+  background-color: #b6ccfe;
+}
+.container h1 {
+  margin-left: 200px;
+  font-size: 3em;
+  font-weight: 300px;
+  position: relative;
+  top: 60px;
+  text-transform: capitalize;
+  font-family: "Zalando Sans Expanded", sans-serif;
+}
+.container p {
+  display: inline-block;
+  position: relative;
+  top: 60px;
+  left: 210px;
+  letter-spacing: 1px;
+  font-family: "Poppins", sans-serif;
+}
+.container button {
+  display: inline-block;
+  font-size: 40px;
+  padding-left: 30px;
+  padding-right: 30px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  border: none;
+  border-radius: 10px;
+  background-color: #0353a4;
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+}
+.container button {
+  position: relative;
+  top: 150px;
+  right: 310px;
+  font-family: "Zalando Sans Expanded", sans-serif;
+  color: white;
+}
+.container-2 {
+  display: flex;
+  justify-content: space-around;
+}
+.menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40%;
+  height: 700px;
+}
+
+/* card one */
+
+.box-1 {
+  width: 400px;
+  height: 500px;
+  background-color: white;
+  border-radius: 15px;
+  font-family: "Poppins", sans-serif;
+  overflow: hidden;
+  border: 1px solid rgba(128, 128, 128, 0.296);
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+}
+.card-1 {
+  width: 380px;
+  height: 250px;
+  background-image: url("stock_images/javaimg.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  border-radius: 15px;
+  margin: 10px;
+}
+.box-1 h1 {
+  font-size: 20px;
+  position: relative;
+  left: 20px;
+  top: 10px;
+}
+.box-1 p {
+  font-size: 15px;
+  position: relative;
+  left: 20px;
+  top: 20px;
+}
+.box-1 button {
+  font-size: 20px;
+  padding-left: 40px;
+  padding-right: 40px;
+  padding-bottom: 10px;
+  padding-top: 10px;
+  position: relative;
+  top: 40px;
+  left: 15px;
+  border-radius: 15px;
+  border: none;
+  outline: none;
+  background-color: #0353a4;
+  color: white;
+}
+
+/* card two */
+
+.box-2 {
+  width: 400px;
+  height: 500px;
+  background-color: white;
+  border-radius: 15px;
+  font-family: "Poppins", sans-serif;
+  overflow: hidden;
+  border: 1px solid rgba(128, 128, 128, 0.296);
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+}
+.card-2 {
+  width: 380px;
+  height: 250px;
+  background-image: url("stock_images/python.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  border-radius: 15px;
+  margin: 10px;
+}
+.box-2 h1 {
+  font-size: 20px;
+  position: relative;
+  left: 20px;
+  top: 10px;
+}
+.box-2 p {
+  font-size: 15px;
+  position: relative;
+  left: 20px;
+  top: 20px;
+}
+.box-2 button {
+  font-size: 20px;
+  padding-left: 40px;
+  padding-right: 40px;
+  padding-bottom: 10px;
+  padding-top: 10px;
+  position: relative;
+  top: 40px;
+  left: 15px;
+  border-radius: 15px;
+  border: none;
+  outline: none;
+  background-color: #0353a4;
+  color: white;
+}
+
+/* card three */
+
+.box-3 {
+  width: 400px;
+  height: 500px;
+  background-color: white;
+  border-radius: 15px;
+  font-family: "Poppins", sans-serif;
+  overflow: hidden;
+  border: 1px solid rgba(128, 128, 128, 0.296);
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+}
+.card-3 {
+  width: 380px;
+  height: 250px;
+  background-image: url("stock_images/aiml.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  border-radius: 15px;
+  margin: 10px;
+}
+.box-3 h1 {
+  font-size: 20px;
+  position: relative;
+  left: 20px;
+  top: 10px;
+}
+.box-3 p {
+  font-size: 15px;
+  position: relative;
+  left: 20px;
+  top: 20px;
+}
+.box-3 button {
+  font-size: 20px;
+  padding-left: 40px;
+  padding-right: 40px;
+  padding-bottom: 10px;
+  padding-top: 10px;
+  position: relative;
+  top: 40px;
+  left: 15px;
+  border-radius: 15px;
+  border: none;
+  outline: none;
+  background-color: #0353a4;
+  color: white;
+}
+.box-1:hover {
+  transform: translateY(-15px);
+  box-shadow: 0 20px 30px rgba(0, 0, 0, 0.15);
+}
+.box-2:hover {
+  transform: translateY(-15px);
+  box-shadow: 0 20px 30px rgba(0, 0, 0, 0.15);
+}
+.box-3:hover {
+  transform: translateY(-15px);
+  box-shadow: 0 20px 30px rgba(0, 0, 0, 0.15);
+}
+.container-2 button:hover {
+  color: #0353a4;
+  background-color: white;
+  border: 1px solid #0353a4;
+}
+.container button:hover {
+  transform: translateY(-15px);
+  box-shadow: 0 20px 30px rgba(0, 0, 0, 0.15);
+}
+.brand-container {
+  width: 100%;
+  height: 250px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #b6ccfe23;
+}
+.heading-brand {
+  width: 100%;
+  height: 100px;
+}
+.heading-brand h1 {
+  color: #0353a4;
+  margin: 20px;
+  font-weight: 100px;
+  position: relative;
+  top: 20px;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+}
+.brand-container img {
+  width: 250px;
+  height: 250px;
+}
+.footer {
+  width: 100%;
+  height: 100px;
+  background-color: #404258;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: "poppins", sans-serif;
+}
+.footer h1 {
+  color: white;
+  margin: 20px;
+}
+
+.footer h1 {
+  color: white;
+  margin: 30px;
+}
+.footer a {
+  color: white;
+  margin: 30px;
+}
+.footer p {
+  color: white;
+  margin: 30px;
+}
